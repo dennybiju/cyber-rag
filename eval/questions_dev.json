@@ -1,0 +1,104 @@
+[
+ {
+  "id": "d01",
+  "question": "What should I do if a vendor I know sends a suspicious email asking me to click a link?",
+  "answerable": true,
+  "gold_doc": "phishing_and_spoofing",
+  "evidence": [
+   "login directly to your account"
+  ],
+  "key_facts": [
+   "directly"
+  ]
+ },
+ {
+  "id": "d02",
+  "question": "Why is it a bad idea to share or reuse a password?",
+  "answerable": true,
+  "gold_doc": "NCSAM_CreatingPasswords",
+  "evidence": [
+   "chips away at your security"
+  ],
+  "key_facts": [
+   "chips away"
+  ]
+ },
+ {
+  "id": "d03",
+  "question": "What is social engineering?",
+  "answerable": true,
+  "gold_doc": "CSI-PHISHING",
+  "evidence": [
+   "attempt to trick someone into revealing information"
+  ],
+  "key_facts": [
+   "trick"
+  ]
+ },
+ {
+  "id": "d04",
+  "question": "Which file extensions should be blocked at the email gateway?",
+  "answerable": true,
+  "gold_doc": "CSI-PHISHING",
+  "evidence": [
+   ".scr, .exe, .pif, and .cpl"
+  ],
+  "key_facts": [
+   ".exe"
+  ]
+ },
+ {
+  "id": "d05",
+  "question": "Can a service force users to change their password on a schedule?",
+  "answerable": true,
+  "gold_doc": "NIST.SP.800-63B-4",
+  "evidence": [
+   "SHALL NOT require subscribers to change passwords periodically"
+  ],
+  "key_facts": [
+   "SHALL NOT"
+  ]
+ },
+ {
+  "id": "d06",
+  "question": "What is the definition of cybersecurity?",
+  "answerable": true,
+  "gold_doc": "cybersecurity_101",
+  "evidence": [
+   "protecting networks, devices, and data from unlawful"
+  ],
+  "key_facts": [
+   "protecting networks"
+  ]
+ },
+ {
+  "id": "d07",
+  "question": "What is the best antivirus product to buy?",
+  "answerable": false
+ },
+ {
+  "id": "d08",
+  "question": "How do I set up a VPN on my iPhone?",
+  "answerable": false
+ },
+ {
+  "id": "d09",
+  "question": "Who won the 2022 FIFA World Cup?",
+  "answerable": false
+ },
+ {
+  "id": "d10",
+  "question": "How do I report a cyber crime in the United Kingdom?",
+  "answerable": false
+ },
+ {
+  "id": "d11",
+  "question": "How does blockchain mining work?",
+  "answerable": false
+ },
+ {
+  "id": "d12",
+  "question": "What is the recipe for chocolate cake?",
+  "answerable": false
+ }
+]

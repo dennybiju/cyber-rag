@@ -1,0 +1,465 @@
+{
+  "mode": "extractive",
+  "llm_model": null,
+  "embedder": "lsa",
+  "vector_store": "faiss",
+  "chunks": 583,
+  "documents": [
+    {
+      "name": "CSI-PHISHING-GUIDANCE.pdf",
+      "title": "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC)",
+      "chunks": 49,
+      "sha256": "387b9024b5290b786fd504246c04a74c8994411202f83f1f811109d259f4932b"
+    },
+    {
+      "name": "NCSAM_CreatingPasswords_2020.pdf",
+      "title": "CISA Creating Passwords guide",
+      "chunks": 6,
+      "sha256": "e5ec536890417777fa9ee9909cfefb6338d2813fd388ca1d62caf13a24548376"
+    },
+    {
+      "name": "NIST.SP.800-63B-4.pdf",
+      "title": "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management",
+      "chunks": 511,
+      "sha256": "d9ab89576b5ae2cfb3ba37781110788dea27a85a5079496dbfc1a79834670afd"
+    },
+    {
+      "name": "Top-Cybersecurity-Best-Practices-Basic-Final-508.pdf",
+      "title": "CISA Top Cybersecurity Best Practices (Basic)",
+      "chunks": 1,
+      "sha256": "4f085f1bf3a4b0eb8a1dd39fa78eb32383fa0cba4828dfbbb900d1ea354b8512"
+    },
+    {
+      "name": "cybersecurity_101_tip_sheet_2022_092022.pdf",
+      "title": "CISA Cybersecurity 101 tip sheet",
+      "chunks": 6,
+      "sha256": "3a3bce3f6d74433260d45ce1277f57c7b113e7aac3f75312d6cd99f4c1608890"
+    },
+    {
+      "name": "phishing_and_spoofing_tip_sheet_2022_092022.pdf",
+      "title": "CISA Phishing and Spoofing tip sheet",
+      "chunks": 10,
+      "sha256": "722367c5fcadbc4a098919c70f0be36a47e533e6c7a1de6952db58907f5113cc"
+    }
+  ],
+  "skipped": [],
+  "gate_coverage": 0.4102451672371308,
+  "gate_dev_accuracy": 0.9166666666666666,
+  "metrics": {
+    "questions": 24,
+    "answerable": 16,
+    "unanswerable": 8,
+    "errors": 0,
+    "hit_at_1": 0.5,
+    "hit_at_3": 0.625,
+    "hit_at_5": 0.75,
+    "mrr": 0.59375,
+    "answered_rate_answerable": 0.875,
+    "citation_correct_among_answered": 0.7142857142857143,
+    "key_fact_among_answered": 0.7142857142857143,
+    "fully_correct_answerable": 0.5625,
+    "abstained_correctly_unanswerable": 0.875,
+    "decision_accuracy": 0.875
+  },
+  "retrieval_ablation": {
+    "bm25": {
+      "hit_at_1": 0.625,
+      "hit_at_3": 0.75,
+      "hit_at_5": 0.75,
+      "mrr": 0.6875
+    },
+    "dense": {
+      "hit_at_1": 0.5,
+      "hit_at_3": 0.625,
+      "hit_at_5": 0.625,
+      "mrr": 0.5520833333333334
+    },
+    "hybrid": {
+      "hit_at_1": 0.5,
+      "hit_at_3": 0.625,
+      "hit_at_5": 0.75,
+      "mrr": 0.59375
+    }
+  },
+  "records": [
+    {
+      "id": "t01",
+      "question": "How long must a password be when it is the only authentication factor?",
+      "answerable": true,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": true,
+      "answer": "Utilize a password manager to remember all your long passwords. [1] Passwords must be of sufficient effective strength and secrecy that it would be impractical for an attacker to guess or otherwise discover the correct secret value. [2] For example, a password must not be usable to obtain a new list of look-up secrets. [3]",
+      "reason": "",
+      "sources": [
+        "CISA Creating Passwords guide (p. 1)",
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 24)",
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 76)"
+      ],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.6758873885065676
+    },
+    {
+      "id": "t02",
+      "question": "What is the minimum length for a password that is only used as part of multi-factor authentication?",
+      "answerable": true,
+      "retrieval_rank": 1,
+      "error": null,
+      "answered": true,
+      "answer": "Verifiers and CSPs SHALL require passwords that are used as a single-factor authentication mechanism to be a minimum of 15 characters in length. [1] Verifiers and CSPs MAY allow passwords that are only used as part of multi-factor authentication processes to be shorter but SHALL require them to be a minimum of eight characters in length. [1] Many of these terms lack a single, consistent definition, warranting careful attention to how the terms are defined here. account recovery The ability to regain ownership of a subscriber account and its associated information and privileges. activation The process of inputting an activation factor into a multi-factor authenticator to enable its use for authentication. activation factor An additional authentication factor that is used to enable successful authentication with a multi-factor authenticator. activation secret A password that is used locally as an activation factor for a multi-factor authenticator. applicant A subject undergoing the processes of identity proofing and enrollment. approved cryptography An encryption algorithm, hash function, random bit generator, or similar [2]",
+      "reason": "",
+      "sources": [
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 25)",
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 113)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 1.0
+    },
+    {
+      "id": "t03",
+      "question": "Should websites force users to include digits and symbols in their passwords?",
+      "answerable": true,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": true,
+      "answer": "The most notable form is composition rules, which require users to choose passwords that are constructed using a mix of character types (e.g., at least one digit, uppercase letter, and symbol). [1] For example, a user who might have chosen \u201cpassword\u201d as their password would be relatively likely to choose \u201cPassword1\u201d if required to include an uppercase letter and a number or \u201cPassword1!\u201d if a symbol is also required. [2]",
+      "reason": "",
+      "sources": [
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 98)",
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 99)"
+      ],
+      "cited_gold": false,
+      "key_fact": true,
+      "coverage": 0.5243096089427246
+    },
+    {
+      "id": "t04",
+      "question": "Does NIST say websites should allow password managers?",
+      "answerable": true,
+      "retrieval_rank": 4,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.35 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.3470182983113102
+    },
+    {
+      "id": "t05",
+      "question": "What is the recommended maximum password length that a verifier should allow?",
+      "answerable": true,
+      "retrieval_rank": 1,
+      "error": null,
+      "answered": true,
+      "answer": "Verifiers and CSPs MAY allow passwords that are only used as part of multi-factor authentication processes to be shorter but SHALL require them to be a minimum of eight characters in length. [1] Verifiers and CSPs SHOULD permit a maximum password length of at least 64 characters. [1] Verifiers MAY make limited allowances for mistyping (e.g., removing leading and trailing whitespace characters before verification, allowing the verification of passwords with differing cases for the leading character) if the password remains at least the required minimum length after such processing and the complexity of the resulting password is not significantly reduced. [2]",
+      "reason": "",
+      "sources": [
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 25)",
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 27)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 0.7762689778377255
+    },
+    {
+      "id": "t06",
+      "question": "Can email be used for out-of-band authentication?",
+      "answerable": true,
+      "retrieval_rank": 1,
+      "error": null,
+      "answered": true,
+      "answer": "For additional authenticator requirements that are specific to using the PSTN for out-of-band authentication, see Sec. [1] Email SHALL NOT be used for out-of-band authentication because it may be vulnerable to: Access using only a password Interception in transit or at intermediate mail servers Rerouting attacks, such as those caused by Domain Name System (DNS) spoofing Confirmation codes that are sent to validate email addresses or are issued as recovery codes (see Sec. [1] Out-of-Band Authenticators The out-of-band authenticator SHALL establish a separate channel with the verifier to retrieve the out-of-band secret or authentication request. [2]",
+      "reason": "",
+      "sources": [
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 31)",
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 31)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 1.0
+    },
+    {
+      "id": "t07",
+      "question": "Why are SMS and voice MFA considered weak?",
+      "answerable": true,
+      "retrieval_rank": 2,
+      "error": null,
+      "answered": true,
+      "answer": "Despite this, if weak forms of MFA are enabled, malicious actors can still obtain access through phishing and other techniques. [1] Instances of weak MFA implementation include the following: Accounts using MFA without Fast Identity Online (FIDO) MFA or Public Key Infrastructure (PKI)- based MFA enabled. [1] Thus, malicious actors may authenticate with the compromised user's credentials, if they do not have number matching enabled SMS or voice MFA. [2]",
+      "reason": "",
+      "sources": [
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 4)",
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 4)"
+      ],
+      "cited_gold": true,
+      "key_fact": false,
+      "coverage": 0.6366578333453365
+    },
+    {
+      "id": "t08",
+      "question": "What is number matching in MFA used for?",
+      "answerable": true,
+      "retrieval_rank": 1,
+      "error": null,
+      "answered": true,
+      "answer": "If an organization that uses mobile push-notification based MFA is unable to implement phishing-resistant MFA, use number matching to mitigate MFA fatigue. [1] Push-notification MFA without number matching. [2] fact sheets for Implementing Phishing Resistant MFA and Implementing Number Matching in MFA Applications. o Note: Deploying PKI-based MFA requires highly mature identity access and management programs and is not widely supported by commonly used services. o Prioritizing phishing-resistant MFA for administrator and privileged user accounts, such as those with access to e-discovery tools or broad access to customer or financial data. o Implementing centralized logins around a Single Sign On (SSO) program. [3]",
+      "reason": "",
+      "sources": [
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 6)",
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 4)",
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 7)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 1.0
+    },
+    {
+      "id": "t09",
+      "question": "How do I report a phishing incident to CISA?",
+      "answerable": true,
+      "retrieval_rank": 1,
+      "error": null,
+      "answered": true,
+      "answer": "CISA urges organizations to promptly report phishing incidents to CISA at report@cisa.gov or call the 24/7 response line at (888) 282-0870. [1] To report spoofing or phishing attempts (or to report that you've been a victim), file a complaint with the FBI's Internet Crime Complaint Center (IC3), or contact your local FBI Field Office to report an incident. [1] A significant network security incident would not only impact production by many employees, but also resource availability and potentially customer or partner data. o Identify and remediate successful phishing attempts. o Promptly report phishing incidents (see the Reporting section). o Develop a documented incident response plan. [2]",
+      "reason": "",
+      "sources": [
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 12)",
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 7)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 1.0
+    },
+    {
+      "id": "t10",
+      "question": "What should an organization do with the affected computer after a phishing attack?",
+      "answerable": true,
+      "retrieval_rank": 4,
+      "error": null,
+      "answered": true,
+      "answer": "Phishing attacks use emails, texts, and malicious websites that appear to be trusted organizations, such as charity organizations or online stores, to obtain user personal information. [1] Reporting suspicious phishing activity is one of the most efficient methods for protecting organizations as it helps email service providers identify new or trending phishing attacks. [2]",
+      "reason": "",
+      "sources": [
+        "CISA Cybersecurity 101 tip sheet (p. 1)",
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 12)"
+      ],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.7073563182995781
+    },
+    {
+      "id": "t11",
+      "question": "What do DMARC, SPF and DKIM do for incoming email?",
+      "answerable": true,
+      "retrieval_rank": 2,
+      "error": null,
+      "answered": true,
+      "answer": "If an email fails the check, it is deemed a spoofed email address, and the mail system will quarantine and report it as malicious. o Multiple recipients can be defined for the receipt of DMARC reports. o These tools reject any incoming email that has a domain that is being spoofed when a DMARC policy of reject is enabled. [1] Enable Domain-based Message Authentication, Reporting, and Conformance (DMARC) for received emails. o DMARC, along with Sender Policy Framework (SPF) and Domain Keys Identified Mail (DKIM), verify the sending server of received emails by checking published rules. [2]",
+      "reason": "",
+      "sources": [
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 6)",
+        "Phishing Guidance: Stopping the Attack Cycle at Phase One (CISA, NSA, FBI, MS-ISAC) (p. 6)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 0.7618683255940925
+    },
+    {
+      "id": "t12",
+      "question": "How can I use a news headline to make a good password?",
+      "answerable": true,
+      "retrieval_rank": 1,
+      "error": null,
+      "answered": true,
+      "answer": "For example, you can use a passphrase such as a news headline or even the title of the last book you read. [1]",
+      "reason": "",
+      "sources": [
+        "CISA Creating Passwords guide (p. 1)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 0.7086013816999558
+    },
+    {
+      "id": "t13",
+      "question": "What is the most secure way to store many unique passwords?",
+      "answerable": true,
+      "retrieval_rank": 1,
+      "error": null,
+      "answered": true,
+      "answer": "The most secure way to store all of your unique passwords is by using a password manager. [1]",
+      "reason": "",
+      "sources": [
+        "CISA Creating Passwords guide (p. 1)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 0.8131037179934473
+    },
+    {
+      "id": "t14",
+      "question": "What can an attacker learn from my job title and birthdate that is risky?",
+      "answerable": true,
+      "retrieval_rank": 1,
+      "error": null,
+      "answered": true,
+      "answer": "If people have key details from your life like your job title, full name, birthdate and more, they can attempt a direct \u201cspear-phishing\u201d attack on you. [1]",
+      "reason": "",
+      "sources": [
+        "CISA Phishing and Spoofing tip sheet (p. 2)"
+      ],
+      "cited_gold": true,
+      "key_fact": true,
+      "coverage": 0.6983049320269362
+    },
+    {
+      "id": "t15",
+      "question": "How can I tell whether a web page address is encrypted?",
+      "answerable": true,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": true,
+      "answer": "This prevents a falsified web page from being able to capture and reuse an authenticator output. [1]",
+      "reason": "",
+      "sources": [
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 106)"
+      ],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.45118450783544634
+    },
+    {
+      "id": "t16",
+      "question": "Which four basic habits does the cybersecurity 101 sheet recommend?",
+      "answerable": true,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.36 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.3611994266875339
+    },
+    {
+      "id": "u01",
+      "question": "How do I set up a firewall on a Windows 11 laptop?",
+      "answerable": false,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.24 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.24325943484160903
+    },
+    {
+      "id": "u02",
+      "question": "What is the best VPN service to buy?",
+      "answerable": false,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.35 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.3538135522609422
+    },
+    {
+      "id": "u03",
+      "question": "How do I recover a hacked Instagram account?",
+      "answerable": false,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.31 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.31094361595114284
+    },
+    {
+      "id": "u04",
+      "question": "How do I remove ransomware from my computer?",
+      "answerable": false,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.21 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.2132696517537873
+    },
+    {
+      "id": "u05",
+      "question": "What are the penalties for cybercrime under India's IT Act?",
+      "answerable": false,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.19 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.19088437058970278
+    },
+    {
+      "id": "u06",
+      "question": "What is the capital of France?",
+      "answerable": false,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": true,
+      "answer": "Notations This guideline uses the following typographical conventions in text: Specific terms in CAPITALS represent normative requirements. [1] When these same terms are not in CAPITALS , the term does not represent a normative requirement. \u2013 The terms \u201c SHALL \u201d and \u201c SHALL NOT \u201d indicate requirements to be followed strictly in order to conform to the publication and from which no deviation is permitted. \u2013 The terms \u201c SHOULD \u201d and \u201c SHOULD NOT \u201d indicate that among several possibilities, one is recommended as particularly suitable without mentioning or excluding others, that a certain course of action is preferred but not necessarily required, or that (in the negative form) a certain possibility or course of action is discouraged but not prohibited. [1] To enhance legibility, consider the use of: * High contrast (i.e., black on white) * Sans serif fonts for electronic displays and serif fonts for printed materials * Fonts that clearly distinguish between characters that are easily confused (e.g., the capital letter \u201cO\u201d and the number zero \u201c0\u201d) * A minimum font size of 12 points as long as the text fits for display on the device \u2013 Avoid using icons (e.g., padlocks or shields) that might be confused with security indicators in browsers. [2]",
+      "reason": "",
+      "sources": [
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 13)",
+        "NIST SP 800-63B-4 Digital Identity Guidelines: Authentication and Authenticator Management (p. 81)"
+      ],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.42011985200133445
+    },
+    {
+      "id": "u07",
+      "question": "Who is the current director of CISA?",
+      "answerable": false,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.21 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.21111993447755834
+    },
+    {
+      "id": "u08",
+      "question": "What is the weather in Mumbai today?",
+      "answerable": false,
+      "retrieval_rank": null,
+      "error": null,
+      "answered": false,
+      "answer": "",
+      "reason": "evidence too weak (coverage 0.28 < 0.41)",
+      "sources": [],
+      "cited_gold": false,
+      "key_fact": false,
+      "coverage": 0.27853380893648855
+    }
+  ]
+}
