@@ -130,4 +130,4 @@ semantic (not lexical) abstention signal; evaluate LLM answers for faithfulness 
   Best Practices (Basic)* (Dec 2024).
 - Libraries: NumPy, SciPy, scikit-learn, FAISS, pypdf, matplotlib, ReportLab, pytest. BM25 and reciprocal rank fusion
   follow the standard published formulations (Robertson and Zaragoza; Cormack et al.).
-- Code written with the help of an AI assistant (Claude); the author is responsible for understanding and defending it.
+- Code written with the help of an AI assistant; the author is responsible for understanding and defending it.

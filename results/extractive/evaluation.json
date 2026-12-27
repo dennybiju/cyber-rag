@@ -2,7 +2,7 @@
   "mode": "extractive",
   "llm_model": null,
   "embedder": "lsa",
-  "vector_store": "faiss",
+  "vector_store": "numpy",
   "chunks": 583,
   "documents": [
     {
